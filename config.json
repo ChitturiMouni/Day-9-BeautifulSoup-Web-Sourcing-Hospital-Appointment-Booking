@@ -1,0 +1,11 @@
+{
+  "target_name": "Lal Bahadur Shastri Hospital \u2014 OPD Schedule",
+  "target_url": "https://lbsh.delhi.gov.in/lbsh/out-patient-department-opd-schedule",
+  "allowed_domains": [
+    "lbsh.delhi.gov.in"
+  ],
+  "timeout_seconds": 15,
+  "min_interval_seconds": 1.0,
+  "output_directory": "output",
+  "user_agent": "EducationalHospitalTableResearch/1.0"
+}
